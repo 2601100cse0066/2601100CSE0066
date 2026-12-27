@@ -1,18 +1,3 @@
-/*
- * Bank Account & Transaction Ledger
- * Language: C
- *
- * Features:
- * - Open bank accounts
- * - Deposit and withdraw money
- * - Transfer funds between accounts
- * - Enforce a minimum balance
- * - List accounts below a chosen balance threshold
- *
- * Compile: gcc -std=c11 -Wall -Wextra -Wpedantic -o bank_ledger main.c
- * Run:     ./bank_ledger
- */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -38,7 +23,7 @@ typedef struct {
         int year;
         int month;
         int day;
-    } last_transaction_date; /* Nested date structure inside Account. */
+    } last_transaction_date;
 } Account;
 
 static Account accounts[MAX_ACCOUNTS];
@@ -72,7 +57,6 @@ static void clear_input_line(void)
 {
     int ch;
     while ((ch = getchar()) != '\n' && ch != EOF) {
-        /* Discard remaining input. */
     }
 }
 
